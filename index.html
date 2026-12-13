@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- Security: CSP and Referrer-Policy set via meta. HSTS and X-Content-Type-Options need real response headers (Cloudflare), see DEPLOY.md -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://breachforge.co.uk; base-uri 'self'; form-action 'self'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="CyberSpartans is a cybersecurity and cloud consultancy. Security validation, vulnerability management, cloud audits and FinOps for organisations that want measurable assurance.">
 <link rel="canonical" href="https://cyberspartans.co.uk">
@@ -420,9 +420,9 @@ body.csa-lock{overflow:hidden}
   </div>
 </header>
 
-<!-- BreachForge Threat Calendar teaser. Data hosted on breachforge.co.uk, isolated in a shadow root. -->
+<!-- BreachForge Threat Calendar teaser. Script self-hosted here, data from breachforge.co.uk over the API. -->
 <div class="wrap" style="padding-top:12px"><div id="bf-threat-banner" data-accent="#2ec27e"></div></div>
-<script src="https://breachforge.co.uk/threat-banner.js" defer></script>
+<script src="/threat-banner.js" defer></script>
 <section class="hero wrap">
   <div class="herotext">
     <div class="eyebrow"><span class="dot"></span>Cybersecurity &amp; Cloud Consultancy</div>
